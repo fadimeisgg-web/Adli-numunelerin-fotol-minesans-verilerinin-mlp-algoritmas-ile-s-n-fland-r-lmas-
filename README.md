@@ -1,0 +1,1 @@
+# Adli-numunelerin-fotol-minesans-verilerinin-mlp-algoritmas-ile-s-n-fland-r-lmas-
